@@ -1,0 +1,7 @@
+{
+  "name": "BharatStore - Merchant eCommerce SaaS",
+  "description": "A mobile-first eCommerce platform for Indian merchants to launch stores in seconds, manage products, and accept UPI payments.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
